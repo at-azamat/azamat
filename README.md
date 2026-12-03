@@ -1,87 +1,95 @@
 
 <div align="center">
 
-<img src="./banner.png" width="100%" alt="Azamat Sherzodovich"/>
-
-<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:6366f1&height=230&section=header&text=Azamat%20Sherzodovich&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Creator%20of%20Unrx%20Cards&descSize=17&descAlignY=58"/>
 
 <a href="https://github.com/at-azamat">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=450&lines=Welcome+to+my+workspace;Web+Developer;Product+Builder;Creator+of+Unrx+Cards;Building+the+future." alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Creator+of+Unrx+Cards;Building+Digital+Products;Turning+Ideas+into+Reality"/>
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-18181B?style=for-the-badge&logo=googlechrome&logoColor=A78BFA)](https://sherzodovich.neocities.org)
-[![GitHub](https://img.shields.io/badge/GITHUB-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/at-azamat)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-09090b?style=for-the-badge&logo=linkedin&logoColor=818cf8)](https://linkedin.com/in/at-azamat)
+[![Instagram](https://img.shields.io/badge/Instagram-09090b?style=for-the-badge&logo=instagram&logoColor=818cf8)](https://instagram.com/mmtklv1)
+[![Email](https://img.shields.io/badge/Email-09090b?style=for-the-badge&logo=gmail&logoColor=818cf8)](mailto:azamatsherzodovich@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=at-azamat&color=8b5cf6&style=flat-square&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=at-azamat&color=6366f1&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
 
----
+## ⚡ About Me
 
-## ◈ About Me
-
-> Turning ideas into digital experiences.
-
-I'm **Azamat Sherzodovich**, a web developer, 
-product builder and student from Uzbekistan.
-
-I enjoy building digital products, exploring 
-new technologies and bringing ideas to life.
+I'm a Full Stack Developer from Uzbekistan, passionate
+about building modern digital products and turning
+ideas into reality.
 
 - 🚀 Creator of **Unrx Cards**
-- 💻 Passionate about web development
-- 🎓 Student & independent learner
-- 📍 Jizzax, Uzbekistan
-- ⚡ Build. Learn. Improve. Repeat.
+- 💻 Building modern full-stack web applications
+- 🎨 Interested in clean UI/UX and minimal design
+- 🌱 Continuously improving my development skills
+- 🌍 Based in Uzbekistan
+- 🤝 Open to collaboration and new opportunities
 
----
-
-## ◈ Featured Project
-
-<table>
-<tr>
-<td>
-
-### 🚀 Unrx Cards
-
-**Digital product · Web development**
-
-A web project with backend functionality,
-built with a focus on digital experiences.
-
-![Development](https://img.shields.io/badge/Development-8B5CF6?style=flat-square)
-![Web](https://img.shields.io/badge/Web-18181B?style=flat-square)
-![Backend](https://img.shields.io/badge/Backend-18181B?style=flat-square)
-
-</td>
-</tr>
-</table>
-
----
-
-## ◈ My Workspace
+## 🚀 Featured Project
 
 <div align="center">
 
-![Git](https://img.shields.io/badge/Git-18181B?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-18181B?style=for-the-badge&logo=github&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-18181B?style=for-the-badge&logo=apple&logoColor=white)
+### UNRX CARDS
+
+**From an idea to a digital product.**
+
+A full-stack web project combining modern design
+with backend functionality.
+
+`Web Development` · `UI/UX` · `Backend`
 
 </div>
 
----
-
-## ◈ GitHub Analytics
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=at-azamat&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=FFFFFF&count_private=true"/>
+**Languages**
 
-<img width="49%" src="https://streak-stats.demolab.com?user=at-azamat&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=FFFFFF&dates=888888&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,php&theme=dark"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=at-azamat&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true"/>
+**Frameworks & Database**
+
+<img src="https://skillicons.dev/icons?i=bootstrap,sass,mysql&theme=dark"/>
+
+**Design & Tools**
+
+<img src="https://skillicons.dev/icons?i=figma,github&theme=dark"/>
+
+</div>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=at-azamat&show_icons=true&hide_border=true&bg_color=09090b&title_color=818cf8&icon_color=818cf8&text_color=ffffff"/>
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=at-azamat&layout=compact&hide_border=true&bg_color=09090b&title_color=818cf8&text_color=ffffff"/>
+
+<br/>
+
+<img width="85%" src="https://streak-stats.demolab.com/?user=at-azamat&hide_border=true&background=09090b&ring=818cf8&fire=6366f1&currStreakLabel=818cf8&sideLabels=ffffff&dates=a1a1aa&currStreakNum=ffffff&sideNums=ffffff"/>
+
+</div>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=at-azamat&bg_color=09090b&color=818cf8&line=6366f1&point=ffffff&area=true&hide_border=true"/>
+
+</div>
+
+## 🏆 Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=at-azamat&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=6"/>
 
 </div>
 
@@ -91,10 +99,8 @@ built with a focus on digital experiences.
 
 ### Let's build something meaningful.
 
-**Designed to create. Driven to improve.**
+**Code. Create. Innovate.**
 
-<sub>© Azamat Sherzodovich</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:8B5CF6&height=110&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:312e81,100:6366f1&height=120&section=footer"/>
 
 </div>
